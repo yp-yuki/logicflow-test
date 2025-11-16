@@ -1,0 +1,117 @@
+.app-container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f7fa;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.toolbar {
+  padding: 16px 24px;
+  background: white;
+  border-bottom: 1px solid #e4e7ed;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.toolbar h2 {
+  margin: 0;
+  color: #303133;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.legend {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #606266;
+}
+
+.line {
+  width: 40px;
+  height: 3px;
+}
+
+.auto-line {
+  background: #67C23A;
+}
+
+.manual-line {
+  background: #E6A23C;
+  border-bottom: 3px dashed #E6A23C;
+}
+
+.node-sample {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #ECF5FF;
+  border: 2px solid #409EFF;
+}
+
+.flow-container {
+  flex: 1;
+  background: white;
+  margin: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+/* 自定义菜单样式 */
+.custom-menu {
+  animation: menuAppear 0.2s ease;
+}
+
+@keyframes menuAppear {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.menu-item {
+  padding: 8px 16px;
+  cursor: pointer;
+  border-bottom: 1px solid #f0f0f0;
+  transition: all 0.2s;
+  font-size: 14px;
+  color: #606266;
+}
+
+.menu-item:hover {
+  background: #f5f7fa;
+  color: #409EFF;
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+}
+
+.custom-menu {
+  position: fixed;
+  left: 0px;
+  top: 0px;
+  background: white;
+  border: 1px solid #e4e7ed;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  min-width: 120px;
+}
